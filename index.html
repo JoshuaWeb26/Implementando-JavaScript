@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Implementando Js</title>
+</head>
+<body style="background-color: #111;">
+
+  <h1 style="color: #fff; font-size: 2.3rem; text-align: center;">Nuevo programa</h1>
+
+  <script>
+    let numero = 2;
+    while (numero <= 17) {
+      numero++;
+      document.write(`<p style="color: #0fff13; text-align: center;">congratulations: ${numero}</p>`);
+    }
+
+    let incognita = Number(prompt("Cual es tu edad"));
+
+    if (incognita < 18) {
+      document.write(`<p style="color: #fff; text-align: center;">Eres menor de 18, necesitas la ayuda de un mayor de edad</p>`);
+    } else if (incognita > 18) {
+      document.write(`<p style="color: #fff; text-align: center;">Bienvenido a nuestro programa</p>`);
+    } else {
+      document.write(`<p style="color: #fff; text-align: center;">Tienes 18 años, bienvenido a nuestro programa</p>`);
+    }
+  </script>
+
+</body>
+</html>
